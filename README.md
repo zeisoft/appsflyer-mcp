@@ -184,22 +184,22 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards — 31 days a report. A longer question is refused rather than answered with a fortnight's figures; AppsFlyer allows 120 reports a day for the account and 24 per app, and that allowance is SHARED with the export page in the AppsFlyer dashboard. Reports pulled here are reports you cannot download there that day; Re-engagement and acquisition count different people. A re-engagement figure is not part of an install figure, and the same person can appear in both; A cohort follows the people who ARRIVED in a period forwards, so it never adds up to that period's own installs or revenue; Apple's SKAdNetwork figures for iOS are a second count of the same campaigns, not a part of the first: they cover every device rather than only those that allowed tracking, and adding the two counts an install twice; A SKAdNetwork postback arrives at least a day after the install and version 4 sends two more later still, so the last few days are always still filling in; Cost is whatever the media source chose to report, and most report nothing. An absent cost is unknown, not zero, so ROI and cost-per-install are withheld rather than computed from a gap; AppsFlyer does not state a currency anywhere in its reports. Unless one was entered when connecting, the amounts are in the app account's own currency and nothing here can say which; Revenue is GROSS: what the buyer paid, before the store's cut and tax. The rates AppsFlyer deducts can be read, but no net figure is computed from them, because that needs the country of each purchase and the reports do not carry one; The rows carry the people. AppsFlyer's raw columns include device identifiers, the advertising id, the IP address and the device model of an app's users; Ninety days. AppsFlyer deletes raw data past that and no request reaches it; the aggregate reports go further back; Twenty-four pulls a day per report type, and that allowance is SHARED with the export page in the AppsFlyer dashboard. Raw data read here is raw data you cannot download there that day; Real time, so the same question asked twice can return different rows. | Yes — every change waits for your approval |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards — 31 days a report. A longer question is refused rather than answered with a fortnight's figures; AppsFlyer allows 120 reports a day for the account and 24 per app, and that allowance is SHARED with the export page in the AppsFlyer dashboard. Reports pulled here are reports you cannot download there that day; Re-engagement and acquisition count different people. A re-engagement figure is not part of an install figure, and the same person can appear in both; A cohort follows the people who ARRIVED in a period forwards, so it never adds up to that period's own installs or revenue; Apple's SKAdNetwork figures for iOS are a second count of the same campaigns, not a part of the first: they cover every device rather than only those that allowed tracking, and adding the two counts an install twice; A SKAdNetwork postback arrives at least a day after the install and version 4 sends two more later still, so the last few days are always still filling in; Cost is whatever the media source chose to report, and most report nothing. An absent cost is unknown, not zero, so ROI and cost-per-install are withheld rather than computed from a gap; AppsFlyer does not state a currency anywhere in its reports. Unless one was entered when connecting, the amounts are in the app account's own currency and nothing here can say which; Revenue is GROSS: what the buyer paid, before the store's cut and tax. The rates AppsFlyer deducts can be read, but no net figure is computed from them, because that needs the country of each purchase and the reports do not carry one; The rows carry the people. AppsFlyer's raw columns include device identifiers, the advertising id, the IP address and the device model of an app's users; Ninety days. AppsFlyer deletes raw data past that and no request reaches it; the aggregate reports go further back; Twenty-four pulls a day per report type, and that allowance is SHARED with the export page in the AppsFlyer dashboard. Raw data read here is raw data you cannot download there that day; Real time, so the same question asked twice can return different rows. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-Anything that would change something comes back as a proposal you approve. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
+Your AI assistant asks you before anything that would change something. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -250,7 +250,7 @@ Anything that would change something comes back as a proposal you approve. Nothi
 
 ## What HeyMetra reads from AppsFlyer
 
-One connection is one app. Ask your assistant about installs, cost, revenue, clicks and impressions for a period, grouped by day, media source, campaign, channel, country or app, up to 31 days at a time. Figures AppsFlyer marks as not reported are labelled as such instead of being summed into a total that looks complete. When you connect, you choose whether your assistant may also propose changes: creating an imported audience, adding people to one or removing them, and a request to erase one user's data. Every change it proposes waits for your approval.
+One connection is one app. Ask your assistant about installs, cost, revenue, clicks and impressions for a period, grouped by day, media source, campaign, channel, country or app, up to 31 days at a time. Figures AppsFlyer marks as not reported are labelled as such instead of being summed into a total that looks complete. When you connect, you choose whether your assistant may also make changes: creating an imported audience, adding people to one or removing them, and a request to erase one user's data. It asks you before each one.
 
 <details>
 <summary>About AppsFlyer</summary>
@@ -266,7 +266,7 @@ The reason to read AppsFlyer through HeyMetra rather than through a server that 
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
